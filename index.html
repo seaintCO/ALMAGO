@@ -42,7 +42,7 @@ gtag('config', 'G-2M6V79H761');
 
     <header class="absolute top-0 w-full max-w-7xl mx-auto p-6 flex justify-between items-center z-30 pointer-events-none">
       <div class="flex items-center gap-3 pointer-events-auto">
-        <div class="text-xl font-semibold tracking-tighter text-white select-none">GD</div>
+        <div class="text-xl font-semibold tracking-tighter text-white select-none">ALMAGO</div>
         <div class="w-px h-4 bg-white/20 mx-1"></div>
         <button id="musicToggleBtn" class="text-zinc-400 hover:text-white transition-colors flex items-center justify-center p-1 focus:outline-none" title="Toggle Music">
           <iconify-icon id="musicToggleIcon" icon="solar:volume-loud-linear" stroke-width="1.5" class="text-xl"></iconify-icon>
@@ -61,24 +61,24 @@ gtag('config', 'G-2M6V79H761');
       <div id="gameContainer" class="w-full h-[50vh] sm:h-[60vh] md:h-[70vh] lg:h-[75vh] min-h-[400px] max-h-[850px] bg-zinc-900/40 rounded-2xl border border-white/5 relative shadow-2xl backdrop-blur-md overflow-hidden cursor-pointer group transition-colors duration-500" style="touch-action: none; background-size: 32px 32px; background-image: linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);">
         <div class="absolute bottom-0 w-full h-1 bg-white/10 z-20 pointer-events-none"></div>
 
-        <div id="player" class="absolute w-8 h-8 rounded-sm z-20 hidden transition-[width] duration-300 flex items-center justify-center pointer-events-none" style="bottom: 4px; left: 64px; transform-origin: center;">
+        <div id="player" class="absolute w-8 h-8 rounded-sm z-20 transition-[width] duration-300 flex items-center justify-center pointer-events-none" style="bottom: 4px; left: 64px; transform-origin: center center; width: 32px;">
           <!-- Cube -->
-          <div id="cubeSprite" class="w-full h-full bg-white rounded-sm transition-all duration-300" style="box-shadow: 0 0 24px rgba(255, 255, 255, 0.3);"></div>
+          <div id="cubeSprite" class="w-full h-full bg-white rounded-sm transition-all duration-300" style="box-shadow: rgba(255, 255, 255, 0.3) 0px 0px 24px; background-color: rgb(255, 255, 255);"></div>
           <!-- Ship -->
-          <div id="shipSprite" class="w-full h-full text-white hidden">
+          <div id="shipSprite" class="w-full h-full text-white hidden" style="color: rgb(255, 255, 255);">
             <svg id="shipSvg" class="w-full h-full" style="filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.6));" viewBox="0 0 32 32" fill="currentColor">
               <path d="M2 10 L8 10 L16 4 L26 4 L28 12 L32 16 L28 20 L26 28 L16 28 L8 22 L2 22 C0 22 0 10 2 10 Z"></path>
               <rect x="16" y="10" width="8" height="12" fill="#09090b" rx="2"></rect>
             </svg>
           </div>
           <!-- Wave -->
-          <div id="waveSprite" class="w-full h-full text-white hidden">
+          <div id="waveSprite" class="w-full h-full text-white hidden" style="color: rgb(255, 255, 255);">
             <svg id="waveSvg" class="w-full h-full" style="filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.6));" viewBox="0 0 32 32" fill="currentColor">
               <path d="M4 4 L28 16 L4 28 Z"></path>
             </svg>
           </div>
           <!-- UFO -->
-          <div id="ufoSprite" class="w-full h-full text-white hidden">
+          <div id="ufoSprite" class="w-full h-full text-white hidden" style="color: rgb(255, 255, 255);">
             <svg id="ufoSvg" class="w-full h-full" style="filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.6));" viewBox="0 0 32 32" fill="currentColor">
               <path d="M16 4 C8 4, 4 14, 4 14 L28 14 C28 14, 24 4, 16 4 Z"></path>
               <rect x="2" y="14" width="28" height="6" rx="3" fill="#fff" opacity="0.9"></rect>
@@ -86,7 +86,7 @@ gtag('config', 'G-2M6V79H761');
             </svg>
           </div>
           <!-- Ball -->
-          <div id="ballSprite" class="w-full h-full text-white hidden">
+          <div id="ballSprite" class="w-full h-full text-white hidden" style="color: rgb(255, 255, 255);">
             <svg id="ballSvg" class="w-full h-full" style="filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.6));" viewBox="0 0 32 32" fill="currentColor">
               <circle cx="16" cy="16" r="14"></circle>
               <circle cx="16" cy="16" r="8" fill="none" stroke="#09090b" stroke-width="3"></circle>
@@ -94,7 +94,7 @@ gtag('config', 'G-2M6V79H761');
             </svg>
           </div>
           <!-- Swing -->
-          <div id="swingSprite" class="w-full h-full text-white hidden">
+          <div id="swingSprite" class="w-full h-full text-white hidden" style="color: rgb(255, 255, 255);">
             <svg id="swingSvg" class="w-full h-full" style="filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.6));" viewBox="0 0 32 32" fill="currentColor">
               <circle cx="16" cy="18" r="12"></circle>
               <circle cx="16" cy="18" r="4" fill="#09090b"></circle>
@@ -102,7 +102,7 @@ gtag('config', 'G-2M6V79H761');
             </svg>
           </div>
           <!-- Spider -->
-          <div id="spiderSprite" class="w-full h-full text-white hidden">
+          <div id="spiderSprite" class="w-full h-full text-white hidden" style="color: rgb(255, 255, 255);">
             <svg id="spiderSvg" class="w-full h-full" style="filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.6));" viewBox="0 0 32 32" fill="none">
               <circle cx="16" cy="16" r="8" fill="currentColor"></circle>
               <path d="M12 16 L4 8 M12 16 L4 24 M20 16 L28 8 M20 16 L28 24 M16 24 L16 32 M16 8 L16 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
@@ -149,7 +149,7 @@ gtag('config', 'G-2M6V79H761');
           <button id="editorExitBtn" class="bg-red-500/10 text-red-500 rounded-xl px-4 py-2 text-xs font-semibold hover:bg-red-500/20 transition-all shrink-0">Exit</button>
         </div>
 
-        <div id="overlay" class="absolute inset-0 bg-zinc-950/70 backdrop-blur-sm flex flex-col items-center justify-center z-30 transition-opacity duration-300">
+        <div id="overlay" class="absolute inset-0 bg-zinc-950/70 backdrop-blur-sm flex-col items-center justify-center z-30 transition-opacity duration-300">
           <button id="customizeBtn" class="absolute top-5 left-5 p-2 text-zinc-400 hover:text-white transition-colors focus:outline-none pointer-events-auto" title="Customize">
             <iconify-icon icon="solar:palette-linear" class="text-2xl" stroke-width="1.5"></iconify-icon>
           </button>
@@ -158,9 +158,9 @@ gtag('config', 'G-2M6V79H761');
           </button>
 
           <div id="logoContainer" class="mb-8 p-4 bg-white/5 rounded-2xl border border-white/10 shadow-xl transition-colors duration-300">
-            <iconify-icon icon="solar:box-linear" class="text-5xl text-white drop-shadow-md transition-colors duration-300" stroke-width="1.5"></iconify-icon>
+            <iconify-icon icon="solar:box-linear" class="text-5xl text-white drop-shadow-md transition-colors duration-300" stroke-width="1.5" style="color: rgb(255, 255, 255);"></iconify-icon>
           </div>
-          <h1 id="overlayTitle" class="text-3xl font-semibold tracking-tight text-white mb-2">Geometry Dash</h1>
+          <h1 class="text-3xl font-semibold tracking-tight text-white mb-2" id="overlayTitle">ALMA </h1>
           <p id="overlaySubtitle" class="text-sm text-zinc-400 mb-6 font-medium text-center px-4">Hold Space/Tap to fly or jump</p>
 
           <div id="levelSelectorsContainer" class="flex flex-col items-center pointer-events-auto w-full mb-8">
